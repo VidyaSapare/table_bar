@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+
+/* small tweaks for table responsiveness */
+.table-responsive { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (max-width: 420px) {
+  .hide-mobile { display: none; }
+  .small-padding { padding: 8px; }
+}

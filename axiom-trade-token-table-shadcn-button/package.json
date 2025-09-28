@@ -1,0 +1,35 @@
+{
+  "name": "axiom-trade-token-table",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "accessibility:check": "node tools/a11y-check.js"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "typescript": "5.5.0",
+    "tailwindcss": "^3.5.0",
+    "postcss": "^8.4.20",
+    "autoprefixer": "^10.4.14",
+    "@reduxjs/toolkit": "^1.9.5",
+    "react-redux": "^8.1.2",
+    "@tanstack/react-query": "^5.0.0",
+    "clsx": "^1.2.1",
+    "@radix-ui/react-tooltip": "^1.0.0",
+    "@radix-ui/react-popover": "^1.0.0",
+    "@radix-ui/react-dialog": "^1.0.0"
+  },
+  "devDependencies": {
+    "eslint": "8.48.0",
+    "eslint-config-next": "14.0.0",
+    "axe-core": "^4.6.3",
+    "puppeteer": "^21.3.8",
+    "shadcn-ui": "latest"
+  }
+}
